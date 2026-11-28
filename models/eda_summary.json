@@ -1,0 +1,59 @@
+{
+  "data_quality": {
+    "rows": 1470,
+    "columns": 35,
+    "duplicate_rows": 0,
+    "missing_values_total": 0,
+    "missing_by_column": {},
+    "constant_columns": [
+      "EmployeeCount",
+      "Over18",
+      "StandardHours"
+    ]
+  },
+  "n_rows_clean": 1470,
+  "attrition_rate_pct": 16.12,
+  "imbalance_ratio_stay_to_leave": 5.2,
+  "top_numeric_correlations_with_attrition": {
+    "TotalWorkingYears": -0.171,
+    "JobLevel": -0.169,
+    "YearsInCurrentRole": -0.161,
+    "MonthlyIncome": -0.16,
+    "Age": -0.159,
+    "YearsWithCurrManager": -0.156,
+    "StockOptionLevel": -0.137,
+    "YearsAtCompany": -0.134,
+    "JobInvolvement": -0.13,
+    "JobSatisfaction": -0.103
+  },
+  "rate_by_department": {
+    "Human Resources": 19.05,
+    "Research & Development": 13.84,
+    "Sales": 20.63
+  },
+  "rate_by_overtime": {
+    "No": 10.44,
+    "Yes": 30.53
+  },
+  "rate_by_jobrole": {
+    "Healthcare Representative": 6.87,
+    "Human Resources": 23.08,
+    "Laboratory Technician": 23.94,
+    "Manager": 4.9,
+    "Manufacturing Director": 6.9,
+    "Research Director": 2.5,
+    "Research Scientist": 16.1,
+    "Sales Executive": 17.48,
+    "Sales Representative": 39.76
+  },
+  "rate_by_gender": {
+    "Female": 14.8,
+    "Male": 17.01
+  },
+  "avg_age": 36.9,
+  "avg_monthly_income": 6503.0,
+  "median_income_left_vs_stayed": {
+    "left": 3202.0,
+    "stayed": 5204.0
+  }
+}

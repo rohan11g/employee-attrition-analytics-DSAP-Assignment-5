@@ -1,0 +1,9 @@
+# Minimal set for training/retraining inside a Watson Studio Job
+numpy
+pandas
+scikit-learn
+matplotlib
+joblib
+python-dotenv
+requests
+ibm-watsonx-ai

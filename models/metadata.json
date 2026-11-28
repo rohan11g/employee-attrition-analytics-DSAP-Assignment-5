@@ -1,0 +1,255 @@
+{
+  "feature_columns": [
+    "Age",
+    "BusinessTravel",
+    "DailyRate",
+    "Department",
+    "DistanceFromHome",
+    "Education",
+    "EducationField",
+    "EnvironmentSatisfaction",
+    "Gender",
+    "HourlyRate",
+    "JobInvolvement",
+    "JobLevel",
+    "JobRole",
+    "JobSatisfaction",
+    "MaritalStatus",
+    "MonthlyIncome",
+    "MonthlyRate",
+    "NumCompaniesWorked",
+    "OverTime",
+    "PercentSalaryHike",
+    "PerformanceRating",
+    "RelationshipSatisfaction",
+    "StockOptionLevel",
+    "TotalWorkingYears",
+    "TrainingTimesLastYear",
+    "WorkLifeBalance",
+    "YearsAtCompany",
+    "YearsInCurrentRole",
+    "YearsSinceLastPromotion",
+    "YearsWithCurrManager"
+  ],
+  "numeric_cols": [
+    "Age",
+    "DailyRate",
+    "DistanceFromHome",
+    "Education",
+    "EnvironmentSatisfaction",
+    "HourlyRate",
+    "JobInvolvement",
+    "JobLevel",
+    "JobSatisfaction",
+    "MonthlyIncome",
+    "MonthlyRate",
+    "NumCompaniesWorked",
+    "PercentSalaryHike",
+    "PerformanceRating",
+    "RelationshipSatisfaction",
+    "StockOptionLevel",
+    "TotalWorkingYears",
+    "TrainingTimesLastYear",
+    "WorkLifeBalance",
+    "YearsAtCompany",
+    "YearsInCurrentRole",
+    "YearsSinceLastPromotion",
+    "YearsWithCurrManager"
+  ],
+  "categorical_cols": [
+    "BusinessTravel",
+    "Department",
+    "EducationField",
+    "Gender",
+    "JobRole",
+    "MaritalStatus",
+    "OverTime"
+  ],
+  "categories": {
+    "BusinessTravel": [
+      "Non-Travel",
+      "Travel_Frequently",
+      "Travel_Rarely"
+    ],
+    "Department": [
+      "Human Resources",
+      "Research & Development",
+      "Sales"
+    ],
+    "EducationField": [
+      "Human Resources",
+      "Life Sciences",
+      "Marketing",
+      "Medical",
+      "Other",
+      "Technical Degree"
+    ],
+    "Gender": [
+      "Female",
+      "Male"
+    ],
+    "JobRole": [
+      "Healthcare Representative",
+      "Human Resources",
+      "Laboratory Technician",
+      "Manager",
+      "Manufacturing Director",
+      "Research Director",
+      "Research Scientist",
+      "Sales Executive",
+      "Sales Representative"
+    ],
+    "MaritalStatus": [
+      "Divorced",
+      "Married",
+      "Single"
+    ],
+    "OverTime": [
+      "No",
+      "Yes"
+    ]
+  },
+  "numeric_ranges": {
+    "Age": [
+      18.0,
+      60.0
+    ],
+    "DailyRate": [
+      102.0,
+      1499.0
+    ],
+    "DistanceFromHome": [
+      1.0,
+      29.0
+    ],
+    "Education": [
+      1.0,
+      5.0
+    ],
+    "EnvironmentSatisfaction": [
+      1.0,
+      4.0
+    ],
+    "HourlyRate": [
+      30.0,
+      100.0
+    ],
+    "JobInvolvement": [
+      1.0,
+      4.0
+    ],
+    "JobLevel": [
+      1.0,
+      5.0
+    ],
+    "JobSatisfaction": [
+      1.0,
+      4.0
+    ],
+    "MonthlyIncome": [
+      1009.0,
+      19999.0
+    ],
+    "MonthlyRate": [
+      2094.0,
+      26999.0
+    ],
+    "NumCompaniesWorked": [
+      0.0,
+      9.0
+    ],
+    "PercentSalaryHike": [
+      11.0,
+      25.0
+    ],
+    "PerformanceRating": [
+      3.0,
+      4.0
+    ],
+    "RelationshipSatisfaction": [
+      1.0,
+      4.0
+    ],
+    "StockOptionLevel": [
+      0.0,
+      3.0
+    ],
+    "TotalWorkingYears": [
+      0.0,
+      40.0
+    ],
+    "TrainingTimesLastYear": [
+      0.0,
+      6.0
+    ],
+    "WorkLifeBalance": [
+      1.0,
+      4.0
+    ],
+    "YearsAtCompany": [
+      0.0,
+      40.0
+    ],
+    "YearsInCurrentRole": [
+      0.0,
+      18.0
+    ],
+    "YearsSinceLastPromotion": [
+      0.0,
+      15.0
+    ],
+    "YearsWithCurrManager": [
+      0.0,
+      17.0
+    ]
+  },
+  "defaults": {
+    "Age": 36.0,
+    "DailyRate": 802.0,
+    "DistanceFromHome": 7.0,
+    "Education": 3.0,
+    "EnvironmentSatisfaction": 3.0,
+    "HourlyRate": 66.0,
+    "JobInvolvement": 3.0,
+    "JobLevel": 2.0,
+    "JobSatisfaction": 3.0,
+    "MonthlyIncome": 4919.0,
+    "MonthlyRate": 14235.5,
+    "NumCompaniesWorked": 2.0,
+    "PercentSalaryHike": 14.0,
+    "PerformanceRating": 3.0,
+    "RelationshipSatisfaction": 3.0,
+    "StockOptionLevel": 1.0,
+    "TotalWorkingYears": 10.0,
+    "TrainingTimesLastYear": 3.0,
+    "WorkLifeBalance": 3.0,
+    "YearsAtCompany": 5.0,
+    "YearsInCurrentRole": 3.0,
+    "YearsSinceLastPromotion": 1.0,
+    "YearsWithCurrManager": 3.0,
+    "BusinessTravel": "Travel_Rarely",
+    "Department": "Research & Development",
+    "EducationField": "Life Sciences",
+    "Gender": "Male",
+    "JobRole": "Sales Executive",
+    "MaritalStatus": "Married",
+    "OverTime": "No"
+  },
+  "best_model": "LDA",
+  "family": "Discriminant Analysis",
+  "thresholds": {
+    "high": 0.15000000000000002,
+    "medium": 0.07500000000000001
+  },
+  "trained_at": "2026-11-28T17:29:58+00:00",
+  "sklearn_version": "1.9.1",
+  "python_version": "3.14.6",
+  "n_rows": 1470,
+  "n_train": 1176,
+  "n_test": 294,
+  "attrition_rate": 0.16122448979591836,
+  "random_state": 42,
+  "selection_metric": "5-fold CV F2 on training split",
+  "shap_available": false,
+  "data_file": "WA_Fn-UseC_-HR-Employee-Attrition.csv"
+}

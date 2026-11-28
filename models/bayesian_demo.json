@@ -1,0 +1,40 @@
+{
+  "prior_leave": 0.16156462585034015,
+  "prior_stay": 0.8384353741496599,
+  "examples": [
+    {
+      "conditions": [
+        "OverTime = Yes"
+      ],
+      "prior_leave": 0.16156462585034015,
+      "likelihood_given_leave": 0.5104166666666666,
+      "likelihood_given_stay": 0.24696356275303644,
+      "evidence": 0.2895282649159529,
+      "posterior_leave": 0.28482634606233215,
+      "empirical_check": 0.2852941176470588
+    },
+    {
+      "conditions": [
+        "OverTime = Yes",
+        "JobSatisfaction <= 2"
+      ],
+      "prior_leave": 0.16156462585034015,
+      "likelihood_given_leave": 0.24457465277777776,
+      "likelihood_given_stay": 0.09148650199150944,
+      "evidence": 0.11622013179541334,
+      "posterior_leave": 0.33999799912529416
+    },
+    {
+      "conditions": [
+        "OverTime = Yes",
+        "JobSatisfaction <= 2",
+        "MaritalStatus = Single"
+      ],
+      "prior_leave": 0.16156462585034015,
+      "likelihood_given_leave": 0.12228732638888888,
+      "likelihood_given_stay": 0.025834751068452563,
+      "evidence": 0.041418075312400604,
+      "posterior_leave": 0.4770213484146113
+    }
+  ]
+}
